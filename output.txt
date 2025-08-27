@@ -1,0 +1,19 @@
+Machine learning - 6 hours
+Statistics - 4 hours
+Mathematics ii - 4 hours
+Mathematics i - 4 hours
+Algorithms - 5 hours
+Data structures - 5 hours
+Programming basics - 3 hours
+
+Total Estimated Time: 31 hours
+
+
+Advanced machine learning
+Artificial intelligence
+Computer vision
+Data mining
+Deep learning
+Machine learning algorithms
+Pattern recognition
+Recommender systems
